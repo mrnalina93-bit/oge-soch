@@ -1,5 +1,12 @@
 <!DOCTYPE html>
 <html lang="ru"><head>
+<!-- ОГЭ · Практикумы по сочинению 13.3 · Однажды на уроке…
+Общий принцип серии. В начале знакомим с уроком, автором, текстом и кодами заданий.
+Читаем по смысловым частям. У каждого фрагмента есть открытые вопросы и скрытые ответы.
+Во время чтения выбираем два примера и обсуждаем пояснения к ним. Затем выполняем задания 10–12.
+Пишем четыре абзаца по порядку. Сначала даём время на свой вариант, потом заполняем шаблон по кнопке.
+Постепенно сокращаем подсказки в следующих практикумах. Завершаем самопроверкой и сдачей в CloudText.
+Подпись школы и ссылки на запись остаются на каждом развороте. -->
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Каким должен быть настоящий друг? · ОГЭ 13.3 · Однажды на уроке…</title>
 <style>
@@ -219,6 +226,161 @@ dialog h2{font:700 1.35em Story,serif;color:var(--green)}dialog .row{justify-con
 #story #recap .takeaway{padding:.49em .72em}
 #story #recap .takeaway p{line-height:1.28}
 #pane .writein p b{color:#162e24}
+/* Форзац, данные текста и нижняя строка книги */
+:root{--honey:#a56f2d;--peat:#75401f}
+footer{gap:clamp(10px,1.4vw,27px)}
+.school,.nav{flex:0 0 auto}
+.school{font-size:.92em;white-space:nowrap;gap:9px}
+.school b{line-height:1.55}
+.footerJoin{border-left:1px solid #e6cc9173;padding-left:clamp(12px,1.45vw,32px);display:flex;align-items:center;gap:clamp(8px,.86vw,17px)}
+.footerJoin>span{font-size:.98em;font-weight:700;color:#fff4d8;white-space:nowrap}
+.contacts{display:flex;flex-wrap:wrap;gap:.56em;align-items:center}
+.contacts a{display:inline-flex;align-items:center;justify-content:center;gap:.45em;font:700 1em/1.26 Menu,Arial,sans-serif;color:var(--bar);text-decoration:none;border-radius:7px;isolation:isolate;transition:background .15s,box-shadow .15s}
+.contacts a svg{width:1.3em;height:1.3em;color:inherit}
+.contacts a:focus-visible,.book .link:focus-visible{outline:2px solid #d99035;outline-offset:3px}
+.footerJoin .contacts a{font-size:.94em;padding:.6em .74em;background:#173f34;border:1px solid #e7cd9177}
+.footerJoin .contacts a svg{color:#f9dd9e}
+.footerJoin .contacts a:hover{color:white;background:#2c5e4d;border-color:#f6d79a}
+.progress{margin:0 0 0 auto;gap:3px}
+.progress button{width:clamp(6px,.78vw,17px)}
+#counter{margin-left:0;font-size:.95em;color:#fffbef}
+.nav{gap:9px}
+#next{min-width:105px}
+#menuRows button.frontHead{color:#0a4b3b;background:#f4efe1}
+#menuRows button.frontHead.on{background:#e8d7aa}
+#menuRows button.frontHead:hover{background:#eddfbc}
+#menuRows button.frontHead span{letter-spacing:.03em}
+#menuRows button span{font-variant-numeric:tabular-nums}
+#menuRows button small{font-weight:400}
+#menuRows button:nth-child(3){border-top:1.4px solid #ae955b}
+#contents{scrollbar-color:#bca981 transparent;scrollbar-width:thin}
+#contents .row{position:sticky;top:-20px;z-index:3;box-shadow:0 -14px 0 0 var(--paper);background:var(--paper);margin:0;padding:7px 0 14px}
+#menuRows .on{font-weight:700}
+.intro .line{min-height:clamp(50px,7.55vh,77px)}
+.intro .bar{font-size:clamp(12px,.97vw,17px)}
+.intro .eyebrow{letter-spacing:.08em}
+.intro .foot{font-size:clamp(12px,.97vw,16px)}
+.intro .foot #footTask{color:var(--green)}
+.intro .introFlag{font:700 clamp(12px,.97vw,16px)/1.2 Menu,sans-serif;color:#815120;white-space:nowrap}
+.intro #story,.intro #pane{display:flex;flex-direction:column;justify-content:flex-start;line-height:1.45;padding-block:.7em}
+.intro #story .front,.intro #pane .front{flex-shrink:0;margin:auto 0;width:100%}
+.front strong{color:var(--green)}
+.front .overline{font:700 .76em/1.4 Menu,sans-serif;letter-spacing:.1em;color:var(--note);text-transform:uppercase}
+#story .front p{margin:0;text-indent:0}
+.front .bookMark{margin:0 auto .92em;width:8.8em;height:4.15em;color:var(--green)}
+.front .authTitle{font-size:2.28em;letter-spacing:-.03em;color:#0c4839;line-height:1.15;font-weight:700;margin:.22em 0 .45em}
+.front.auth{text-align:center;padding:0 3%}
+.front .authorLine{font-size:1.19em;line-height:1.3;font-weight:700;color:var(--green);margin-top:.32em}
+.front .ornLine{width:8.4em;height:1.45em;margin:.92em auto;color:var(--honey)}
+.front.auth .desc{font-size:1.04em;line-height:1.5;max-width:27em;margin:0 auto!important;text-wrap:pretty}
+#story .front.auth .byline{font-style:italic;line-height:1.38;color:#705336;font-size:.94em;margin:.3em 0}
+#pane .front h1{font-size:1.65em;margin:0 0 .39em}
+#pane .front h2{margin:.65em 0 .56em;line-height:1.26;font-size:1.13em}
+.front .stages{list-style:none;padding:0;margin:0}
+.front .stages li{display:flex;gap:.85em;border-bottom:1px solid #ddd0b6;align-items:baseline;padding:.65em 0;font-size:.99em;line-height:1.39}
+.front .stages li span{flex:0 0 3.65em;white-space:nowrap;letter-spacing:.015em;font:700 .82em/1.7 Menu,sans-serif;color:#895221;font-variant-numeric:tabular-nums}
+.front .contacts{margin:.17em 0 0;gap:.63em}
+.front .contacts a{font-size:.9em;padding:.72em 1.15em;min-width:8.2em;line-height:1.2;color:#fffef6;background:#0d5240;border:1.3px solid #0d5240}
+.front .contacts a svg{width:1.23em;height:1.23em;color:#ffe7a4}
+.front .contacts a:last-child{color:#104c3c;background:#f6f1e0;border-color:#a88e54}
+.front .contacts a:last-child svg{color:#145c48}
+.front .contacts a:hover{background:#246650;color:white;box-shadow:0 3px 4px #123b2b18}
+.front .contacts a:last-child:hover{background:#fbe4ab;color:#104736}
+#story .front.source h2{color:#164d3e;line-height:1.24;font-size:1.51em;margin:.32em 0 .5em;max-width:18em}
+#story .front.source .opening{color:#79421d;font:italic 1.21em/1.42 Story,Georgia,serif;padding:.18em 0 .18em .75em;margin:.88em 0 .9em;border-left:3px solid #be9047}
+.front.source .codeBox{margin-top:1.17em;padding:.75em 1.03em;background:#f7f0de;border-block:1px solid #ccb479;border-radius:3px}
+.front .codeBox h3{margin:0 0 .36em;font-weight:700;font-size:1.02em;color:var(--green)}
+.front .codeRow{display:flex;align-items:center;justify-content:space-between;gap:1em;font:400 .83em/1.34 Menu,sans-serif;padding:.56em 0}
+.codeRow+.codeRow{border-top:1px solid #dccaae}
+.front .codeRow b{font:700 1.18em/1.23 Menu,Arial,sans-serif;letter-spacing:.07em;color:var(--green);white-space:nowrap;user-select:all;cursor:text}
+#pane .front.prompt h1{font-size:1.8em;margin:.28em 0 .55em;line-height:1.24}
+#pane .front.prompt .ask{margin:.6em 0 .8em}
+#pane .front.prompt .ask li{padding:.51em 0}
+#pane .front.prompt .tip{color:var(--pine);padding:.6em .86em;background:#edf2e8;border-left:3px solid #497c5d;font-size:.97em}
+#pane .front.prompt .tip strong{font-weight:700}
+@media(min-width:891px) and (max-width:1180px){
+ footer{gap:11px}
+ .footerJoin{padding-left:12px;gap:8px}
+ .footerJoin .contacts a{padding:.61em .6em}
+ .progress{display:none}
+ #counter{margin-left:auto}
+ .front .authTitle{font-size:2.05em}
+ .front .bookMark{width:7.64em;height:3.58em;margin-bottom:.6em}
+ .front .ornLine{margin:.64em auto}
+ .front .stages li{padding:.52em 0}
+}
+@media(min-width:891px) and (max-height:740px){
+ .front .stages li{padding:.5em 0}
+ .front .bookMark{width:7.64em;height:3.58em;margin-bottom:.6em}
+ .front .ornLine{margin:.64em auto}
+}
+@media(max-width:890px){
+ .top:has(+.intro) #flip{display:none}
+ .book.intro,.book.intro.reading{display:block;position:relative;overflow-y:auto;overflow-x:hidden;background:var(--paper);scrollbar-width:thin;scrollbar-color:#bca981 transparent}
+ .book.intro>.page{display:block!important;overflow:visible;padding:0 22px}
+ .book.intro .left .foot,.book.intro .right .line{display:none}
+ .book.intro #story,.book.intro #pane{display:block;overflow:visible;margin:0;padding:1.2em 0}
+ .book.intro #story{border-bottom:1px solid var(--line)}
+ .book.intro .front.auth{padding:0}
+ .book.intro .authTitle{font-size:1.84em}
+ .book.intro .authTitle br{display:none}
+ .book.intro .bookMark{width:6.5em;height:3em;margin-bottom:.48em}
+ .book.intro .ornLine{margin:.54em auto;height:1em}
+ .book.intro .front .stages li{padding:.4em 0}
+ .book.intro .front .authorLine{font-size:1.14em}
+ .progress{display:none}
+ footer{gap:10px}
+ .school{font-size:10px;line-height:1.35}
+ .footerJoin{gap:5px;padding-left:10px;flex-direction:column;align-items:flex-start}
+ .footerJoin>span{font-size:11.5px}
+ .footerJoin .contacts a{padding:3px 6px;font-size:11.5px}
+ .footerJoin .contacts{gap:5px}
+ #counter{margin-left:auto}
+ #next{min-width:70px}
+}
+@media(max-width:655px){
+ footer{gap:0;display:grid;grid-template-columns:1fr auto auto;grid-template-rows:auto auto;align-content:space-evenly;padding:8px 4px 3px}
+ .school{grid-row:1;grid-column:1/3;min-width:0;font-size:11.5px;max-width:none;line-height:1.22}
+ .school b{font-size:12.5px;line-height:1.5}
+ #counter{grid-row:1;grid-column:3/4;justify-self:end;font-size:13px}
+ .footerJoin{grid-row:2;grid-column:1/3;border-left:none;padding:0;align-items:center;flex-direction:row;gap:7px}
+ .footerJoin>span{font-size:11px}
+ .footerJoin .contacts a{font-size:11.6px;min-height:32px;padding:3px 6px}
+ .footerJoin .contacts a svg{display:none}
+ footer .nav{grid-row:2;grid-column:3;gap:5px}
+ footer .nav #prev{font-size:0;min-width:32px}
+ footer .nav #prev svg{width:15px;height:15px}
+ footer .nav #next{font-size:12px;min-width:54px}
+ #app{grid-template-rows:51px minmax(0,1fr) 91px}
+ .intro .front .contacts{flex-wrap:nowrap}
+ .intro .front .contacts a{min-width:0;flex:1;padding:.7em .5em}
+ #story .front.source h2{font-size:1.36em}
+ .book.intro .front.prompt h1{font-size:1.51em!important}
+ .book.intro .front .codeBox{padding:.7em}
+ .book.intro>.page{padding-inline:16px}
+}
+@media(max-width:398px){
+ .footerJoin>span{font-size:10.7px;max-width:70px;white-space:normal;line-height:1.24}
+ .footerJoin .contacts{gap:4px}
+ .footerJoin{gap:5px}
+ footer .nav .ghost,footer .nav #next{padding:7px 6px;min-height:32px}
+ .footerJoin .contacts a{font-size:11px;padding:4px}
+ .intro .eyebrow{font-size:10px}
+ .intro .bar{font-size:10px}
+}
+@media(max-width:345px){
+ .footerJoin>span{font-size:9.6px;max-width:59px}
+ .footerJoin .contacts a{font-size:10px;padding:4px}
+ .school{font-size:10.5px}
+}
+.front.prompt h1,.front.source h2,.front.source .opening{text-wrap:balance}
+.front .authorLine{text-wrap:balance}
+#pane .front.prompt p strong{white-space:nowrap}
+@media(min-width:891px){
+ .intro #story .front.source .opening{max-width:23em}
+}
+#pane .front.prompt h1{text-wrap:balance}
+
 </style>
 </head>
 <body>
@@ -242,13 +404,14 @@ dialog h2{font:700 1.35em Story,serif;color:var(--green)}dialog .row{justify-con
 <div class="foot"><span id="leftTip">Нажмите на номер для выделения</span><button class="link" id="clear">Снять выделение</button></div></section>
 <section class="page right" aria-label="Задание">
 <div class="line"><div class="eyebrow"><span id="pageNo" class="tape"></span><span id="section"></span></div>
-<div class="clock" role="group" aria-label="Таймер этапа"><span id="time" role="timer"></span><button id="play" aria-label="Запустить таймер" title="Запустить таймер"></button><button id="extend" title="Добавить минуту" aria-label="Добавить минуту">+1</button><button id="reset" title="Сбросить таймер" aria-label="Сбросить таймер"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 5V11H10M4 11A8 8 0 1 1 5 17"/></svg></button></div>
+<span id="flag" class="introFlag" hidden></span><div class="clock" id="clock" role="group" aria-label="Таймер этапа"><span id="time" role="timer"></span><button id="play" aria-label="Запустить таймер" title="Запустить таймер"></button><button id="extend" title="Добавить минуту" aria-label="Добавить минуту">+1</button><button id="reset" title="Сбросить таймер" aria-label="Сбросить таймер"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 5V11H10M4 11A8 8 0 1 1 5 17"/></svg></button></div>
 </div>
 <div id="pane" tabindex="0" class="scroller"></div>
 <div class="foot"><span id="footTask"></span><button id="copy" class="link">Скопировать в чат</button></div>
 </section>
 </main>
 <footer><div class="school"><svg class="flower" viewBox="0 0 45 45" aria-hidden="true"><use href="#leaf"/></svg><div>Онлайн-школа Алины Мироненко<br><b>«Однажды на уроке…»</b></div></div>
+<div class="footerJoin"><span>Записаться на урок</span><div class="contacts" id="footerLinks"><a href="https://max.ru/u/f9LHodD0cOLYE0UGuC9HJnRMLSHzuujca27Ey2JkmIvN96JzHY_6Iisa5a0" target="_blank" rel="noopener noreferrer" aria-label="Записаться на урок в MAX"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M4.6 16.3A9.2 9.2 0 1 1 9 20.7L3 22l1.6-5.7Z"/><path fill="currentColor" d="M7.3 12a4.9 4.9 0 1 1 3 4.5l-2 .5.3-2A5 5 0 0 1 7.3 12Z"/></svg>MAX</a><a href="https://t.me/asmironenko2" target="_blank" rel="noopener noreferrer" aria-label="Записаться на урок в Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.8 3.2c-.3-.3-.9-.3-1.6.1L2 10.4c-1.2.5-1.2 1.2-.2 1.6l4.8 1.6L18.3 6c.5-.3.8 0 .4.3L9.2 15l-.4 4.6c.6 0 .9-.3 1.3-.6l2.4-2.4 5 3.7c.9.4 1.4 0 1.6-.9l3-14.7c.2-.8.1-1.3-.3-1.5Z"/></svg>Telegram</a></div></div>
 <div id="progress" class="progress"></div><div id="counter"></div>
 <nav class="nav"><button id="prev" class="ghost" aria-label="Назад"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 4 2 10 8 16M2 10H19"/></svg>Назад</button><button id="next" class="next">Далее</button></nav>
 </footer></div>
@@ -420,8 +583,45 @@ el('plus').onclick=()=>updateZoom(.1);el('minus').onclick=()=>updateZoom(-.1);
 if(!document.fullscreenEnabled)el('full').hidden=true;
 el('full').onclick=async()=>{if(!document.fullscreenElement)await document.documentElement.requestFullscreen();else await document.exitFullscreen()};
 document.addEventListener('fullscreenchange',()=>{el('full').title=document.fullscreenElement?'Выйти из полноэкранного режима':'На весь экран';el('full').setAttribute('aria-label',el('full').title)});
-el('menu').onclick=()=>{el('menuRows').innerHTML=data.steps.map((s,i)=>'<button class="'+(step===i?'on':'')+'" onclick="el(\'contents\').close();goto('+i+')"><span>'+data.ranges[i]+'</span>'+s+'<small>'+data.mins[i]+' мин</small></button>').join('');el('contents').showModal()};
-document.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||['INPUT','TEXTAREA'].includes(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;if(e.key==='ArrowRight'&&step<last)goto(step+1);if(e.key==='ArrowLeft'&&step>0)goto(step-1)});
+const coverSteps=['Об уроке и запись на занятия','Текст и тема сочинения'];
+const allSteps=coverSteps.concat(data.steps);
+const contactLinks=el('footerLinks').outerHTML.replace('id="footerLinks"','id="frontLinks"');
+const goldLine='<svg class="ornLine" viewBox="0 0 165 26" aria-hidden="true"><g fill="none" stroke="currentColor"><path d="M1 13H60 M105 13H164 M67 13 83 4 99 13 83 22Z"/><path d="M73 13 83 7 93 13 83 19Z" fill="currentColor"/><circle cx="63" cy="13" r="1.5"/><circle cx="102" cy="13" r="1.5"/></g></svg>';
+const insignia='<svg class="bookMark" viewBox="0 0 176 83" aria-hidden="true"><g fill="none" stroke="#ad7d32" stroke-width="1.1"><circle cx="88" cy="41" r="39"/><circle cx="88" cy="41" r="35.5" stroke-dasharray="1 3"/></g><use href="#book" x="61" y="16" width="54" height="46"/><g color="#ad7d32"><use href="#leaf" x="128" y="19" width="44" height="44"/><use href="#leaf" x="128" y="19" width="44" height="44" transform="translate(176 0) scale(-1 1)"/></g></svg>';
+function introPage(i){
+ const pre=i===-2;
+ el('section').textContent=pre?'О практикуме':'Задание 13.3';
+ el('flag').textContent=pre?'60 минут':'ОГЭ по русскому';
+ if(pre){
+ leftPage('Однажды на уроке…','ОГЭ · 9 класс',
+ '<div class="front auth">'+insignia+'<div class="overline">Практикум · Задание 13.3</div><h1 class="authTitle">Сочинение<br> о дружбе</h1><p class="desc">Как выбрать два поступка героя и объяснить, что они говорят о настоящей дружбе?</p>'+goldLine+'<p class="byline">Урок подготовила репетитор<br>по русскому языку</p><div class="authorLine">Мироненко Алина Сергеевна</div></div>',false,'Онлайн-школа «Однажды на уроке…»');
+ el('pane').innerHTML='<div class="front planIntro"><h1>Как пройдёт урок</h1><ol class="stages"><li><span>00–18</span>Прочитаем рассказ по частям. Обсудим выбор героев и наметим два примера.</li><li><span>18–24</span>Выполним задания 10, 11 и 12 по тексту.</li><li><span>24–50</span>Напишем в тетради четыре абзаца сочинения. После каждого сверимся с образцом.</li><li><span>50–60</span>Проверим работу и отправим фотографии в CloudText.</li></ol><h2>Записаться на занятие</h2>'+contactLinks+'</div>';
+ el('footTask').textContent='Приготовьте тетрадь и ручку.';
+ }else{
+ leftPage('Текст для анализа','40 предложений',
+ '<div class="front source"><div class="overline">Автор текста</div><h2>Николай Алексеевич Татаринцев</h2><p class="opening">«Всё началось на перемене перед шестым уроком…»</p><p>Класс собирается сбежать с химии. Петруха Васильев остаётся за партой. Почему его решение так задевает остальных?</p><div class="codeBox"><h3>Открытый банк заданий ФИПИ</h3><div class="codeRow"><span>Код группы заданий к тексту</span><b>AF33F7</b></div><div class="codeRow"><span>Индивидуальный номер задания 13</span><b>4F495A</b></div></div></div>',false,'По Н. А. Татаринцеву');
+ el('pane').innerHTML='<div class="front prompt"><div class="overline">Тема сочинения</div><h1>'+topic+'</h1><p>Напишите сочинение-рассуждение объёмом <strong>не менее 70 слов.</strong></p><ol class="ask"><li>Ответьте на вопрос темы.</li><li>Приведите два примера из прочитанного текста и поясните каждый из них.</li><li>Сделайте вывод.</li></ol><p class="tip"><strong>Во время чтения</strong> отмечайте, что делает герой и какое качество проявляется в его поступке.</p></div>';
+ el('footTask').textContent='Дальше читаем и обсуждаем текст.';
+ }
+ msg='';el('copy').hidden=true;
+}
+function drawNav(i){
+ el('pageNo').textContent=pad(i+3);
+ el('pane').scrollTop=0;el('spread').scrollTop=0;
+ el('counter').textContent=pad(i+3)+' / '+allSteps.length;
+ el('prev').disabled=i===-2;
+ el('next').innerHTML=i===last?'К плану':'Далее <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4 18 10 12 16M2 10H19"/></svg>';
+ el('progress').innerHTML=allSteps.map((s,j)=>'<button aria-label="'+s+'" title="'+s+'" class="'+(i===j-2?'here':i>j-2?'done':'')+'" onclick="goto('+(j-2)+')"></button>').join('');
+}
+el('menu').onclick=()=>{
+ el('menuRows').innerHTML=allSteps.map((s,j)=>{
+  let i=j-2,pre=i<0;
+  return '<button class="'+(step===i?'on ':'')+(pre?'frontHead':'')+'" onclick="el(\'contents\').close();goto('+i+')"><span>'+(pre?pad(j+1):data.ranges[i])+'</span>'+s+'<small>'+(pre?'Введение':data.mins[i]+' мин')+'</small></button>'
+ }).join('');
+ el('contents').showModal();el('contents').scrollTop=0;
+ if(step>=0)el('menuRows').querySelector('.on').scrollIntoView({block:'nearest'});
+};
+document.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||['INPUT','TEXTAREA'].includes(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;if(e.key==='ArrowRight'&&step<last)goto(step+1);if(e.key==='ArrowLeft'&&step>-2)goto(step-1)});
 async function copyText(value,button){
  let done=false;
  try{await navigator.clipboard.writeText(value);done=true}catch(e){let ta=document.createElement('textarea');ta.value=value;ta.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(ta);ta.select();try{done=document.execCommand('copy')}catch(e){}ta.remove()}
@@ -433,15 +633,19 @@ el('copy').onclick=()=>copyText(msg,el('copy'));
 el('prev').onclick=()=>goto(step-1);
 el('next').onclick=()=>{if(step<last)goto(step+1);else el('menu').click()};
 function goto(i){
- if(i<0||i>last)return;step=i;resetTimer();mobileReading(false);
- el('pageNo').textContent=pad(i+1);el('section').textContent=i<6?'Читаем и обсуждаем':i<9?'Задания ОГЭ':i<13?'Пишем в тетради':i===13?'Самопроверка':'Сдача работы';
+ if(i< -2||i>last)return;step=i;running=false;mobileReading(false);
+ el('spread').classList.toggle('intro',i<0);
+ el('clock').hidden=i<0;el('flag').hidden=i>=0;el('flip').hidden=i<0;
+ el('pane').classList.remove('twoOpen','quiz');
+ if(i<0){introPage(i);drawNav(i);return}
+ resetTimer();
+ el('section').textContent=i<6?'Читаем и обсуждаем':i<9?'Задания ОГЭ':i<13?'Пишем в тетради':i===13?'Самопроверка':'Сдача работы';
  el('pane').classList.remove('twoOpen');el('pane').classList.toggle('quiz',i===6||i===7);
  if(i<6){readLeft(i);el('pane').innerHTML=discussion(i);showHints()}
  else if(i<9){testLeft(i-6);state[i-6].shown=false;refreshTest()}
  else if(i<13){essayLeft(i-9);el('pane').innerHTML=essay(i-9)}
  else if(i===13){el('pane').innerHTML=verifyPage();tally()}else el('pane').innerHTML=sendPage();
- el('pane').scrollTop=0;el('counter').textContent=pad(i+1)+' / '+data.steps.length;el('prev').disabled=i===0;el('next').innerHTML=i===last?'К плану':'Далее <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4 18 10 12 16M2 10H19"/></svg>';
- el('progress').innerHTML=data.steps.map((s,j)=>'<button aria-label="'+s+'" title="'+s+'" class="'+(i===j?'here':i>j?'done':'')+'" onclick="goto('+j+')"></button>').join('');
+ drawNav(i);
  el('footTask').textContent=i===last?'Сдайте работу до конца урока':i<6?'Сначала ответьте устно':i<9?'Ответ — в чат по команде':i<13?'Готово? В чат — цифру '+(i-8):'Исправьте неточности';
  el('copy').textContent='Скопировать в чат';el('copy').hidden=i===last;
  if(small()&&i<6)mobileReading(true);
@@ -461,6 +665,6 @@ function fitLeft(){
  }
 }
 window.addEventListener('resize',()=>{if(!small())mobileReading(false);fitLeft()});
-goto(0);document.fonts.ready.then(fitLeft);
+goto(-2);document.fonts.ready.then(fitLeft);
 </script>
 </body></html>
